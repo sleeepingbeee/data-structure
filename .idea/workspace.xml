@@ -15,10 +15,9 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="597924e5-0f5d-4a8c-aa25-fecc02da05fd" name="更改" comment="linked-list0.5">
-      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/editor.xml" afterDir="false" />
+    <list default="true" id="597924e5-0f5d-4a8c-aa25-fecc02da05fd" name="更改" comment="linked-list1.0">
+      <change afterPath="$PROJECT_DIR$/stack_manual/stack_manual.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/linked_list_manual/linked_list_manual.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/linked_list_manual/linked_list_manual.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -75,7 +74,7 @@
     "cidr.known.project.marker": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "D:/zjh/gihub-repositories/data-structure",
+    "last_opened_file_path": "D:/zjh/github-repositories/data-structure",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -84,15 +83,9 @@
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="C/C++ 文件.linked_list_manual.cpp">
+  <component name="RunManager" selected="C/C++ 文件.stack.cpp">
     <configuration name="daynamic_array_manual.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="daynamic_array_manual.cpp" CONFIG_NAME="daynamic_array_manual.cpp">
       <option name="sourceFile" value="dynamic_array_manual\daynamic_array_manual.cpp" />
-      <method v="2">
-        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="dynamic_array.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="dynamic_array.cpp" CONFIG_NAME="dynamic_array.cpp">
-      <option name="sourceFile" value="dynamic_array\dynamic_array.cpp" />
       <method v="2">
         <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
@@ -109,44 +102,57 @@
         <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
     </configuration>
+    <configuration name="stack.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="stack.cpp" CONFIG_NAME="stack.cpp">
+      <option name="sourceFile" value="stack\stack.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="stack_manual.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="stack_manual.cpp" CONFIG_NAME="stack_manual.cpp">
+      <option name="sourceFile" value="stack_manual\stack_manual.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="C/C++ 文件.stack.cpp" />
+        <item itemvalue="C/C++ 文件.stack_manual.cpp" />
         <item itemvalue="C/C++ 文件.linked_list_manual.cpp" />
         <item itemvalue="C/C++ 文件.linked_list.cpp" />
         <item itemvalue="C/C++ 文件.daynamic_array_manual.cpp" />
-        <item itemvalue="C/C++ 文件.dynamic_array.cpp" />
       </list>
     </recent_temporary>
   </component>
-  <component name="SelectedDebugProfileService"><![CDATA[{
-  "profileIdByStamp": [
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
     {
-      "first": {
-        "##RUN_CONFIGURATION##": "C/C++ 文件.linked_list.cpp"
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.linked_list.cpp&quot;
       },
-      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
+      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
     },
     {
-      "first": {
-        "##RUN_CONFIGURATION##": "C/C++ 文件.dynamic_array.cpp"
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.dynamic_array.cpp&quot;
       },
-      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
+      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
     },
     {
-      "first": {
-        "##RUN_CONFIGURATION##": "C/C++ 文件.linked_list_manual.cpp"
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.linked_list_manual.cpp&quot;
       },
-      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
+      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
     },
     {
-      "first": {
-        "##RUN_CONFIGURATION##": "C/C++ 文件.daynamic_array_manual.cpp"
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.daynamic_array_manual.cpp&quot;
       },
-      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
+      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
     }
   ],
-  "modificationCount": 6
-}]]></component>
+  &quot;modificationCount&quot;: 6
+}</component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="默认任务">
       <changelist id="597924e5-0f5d-4a8c-aa25-fecc02da05fd" name="更改" comment="" />
@@ -160,9 +166,22 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="dynamic-array" />
     <MESSAGE value="linked-list0.5" />
-    <option name="LAST_COMMIT_MESSAGE" value="linked-list0.5" />
+    <MESSAGE value="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml" />
+    <MESSAGE value="linked-list1.0" />
+    <option name="LAST_COMMIT_MESSAGE" value="linked-list1.0" />
   </component>
 </project>
