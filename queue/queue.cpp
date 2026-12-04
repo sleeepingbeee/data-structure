@@ -169,11 +169,15 @@ public:
 
     const T& front() const {
         // 这里不能调用 transfer()，因为 const 函数不能修改成员；
-        // 所以 const 版本要求 out_ 里已经有队头。
-        if (out_.empty()) {
-            throw out_of_range("front on empty queue");
+        // 但 out_ 空不代表队列空：元素可能全在 in_ 里，还没倒过来。
+        // 这时队头就是 in_ 的栈底元素，直接取 at(0) 即可，不用倒。
+        if (!out_.empty()) {
+            return out_.top();
         }
-        return out_.top();
+        if (!in_.empty()) {
+            return in_.at(0);
+        }
+        throw out_of_range("front on empty queue");
     }
 
     bool empty() const {

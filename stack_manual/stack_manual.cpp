@@ -10,7 +10,7 @@ private:
     T* data_ = nullptr;
     void grow() {
         int newCap = cap_ == 0 ? 1 : cap_ * 2;
-        T* newData = new T;
+        T* newData = new T[newCap];
         for (int i = 0; i < size_; i++) {
             newData[i] = data_[i];
         }

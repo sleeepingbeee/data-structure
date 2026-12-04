@@ -15,9 +15,11 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="597924e5-0f5d-4a8c-aa25-fecc02da05fd" name="更改" comment="linked-list1.0">
-      <change afterPath="$PROJECT_DIR$/stack_manual/stack_manual.cpp" afterDir="false" />
+    <list default="true" id="597924e5-0f5d-4a8c-aa25-fecc02da05fd" name="更改" comment="stack &amp; queue0.5">
+      <change afterPath="$PROJECT_DIR$/queue_manual/queue_manual.cpp" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/queue/queue.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/queue/queue.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/stack_manual/stack_manual.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/stack_manual/stack_manual.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -61,6 +63,8 @@
     "C/C++ 文件.dynamic_array.cpp.executor": "Run",
     "C/C++ 文件.linked_list.cpp.executor": "Run",
     "C/C++ 文件.linked_list_manual.cpp.executor": "Run",
+    "C/C++ 文件.queue.cpp.executor": "Run",
+    "C/C++ 文件.queue_manual.cpp.executor": "Run",
     "CidrDebugProfileConversion": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.RadMigrateCodeStyle": "true",
@@ -83,21 +87,21 @@
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="C/C++ 文件.stack.cpp">
-    <configuration name="daynamic_array_manual.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="daynamic_array_manual.cpp" CONFIG_NAME="daynamic_array_manual.cpp">
-      <option name="sourceFile" value="dynamic_array_manual\daynamic_array_manual.cpp" />
-      <method v="2">
-        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="linked_list.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="linked_list.cpp" CONFIG_NAME="linked_list.cpp">
-      <option name="sourceFile" value="linked_list\linked_list.cpp" />
-      <method v="2">
-        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="C/C++ 文件.queue.cpp">
     <configuration name="linked_list_manual.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="linked_list_manual.cpp" CONFIG_NAME="linked_list_manual.cpp">
       <option name="sourceFile" value="linked_list_manual\linked_list_manual.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="queue.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="queue.cpp" CONFIG_NAME="queue.cpp">
+      <option name="sourceFile" value="queue\queue.cpp" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="queue_manual.cpp" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="data-structure" TARGET_NAME="queue_manual.cpp" CONFIG_NAME="queue_manual.cpp">
+      <option name="sourceFile" value="queue_manual\queue_manual.cpp" />
       <method v="2">
         <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
       </method>
@@ -116,43 +120,43 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="C/C++ 文件.queue.cpp" />
+        <item itemvalue="C/C++ 文件.queue_manual.cpp" />
         <item itemvalue="C/C++ 文件.stack.cpp" />
         <item itemvalue="C/C++ 文件.stack_manual.cpp" />
         <item itemvalue="C/C++ 文件.linked_list_manual.cpp" />
-        <item itemvalue="C/C++ 文件.linked_list.cpp" />
-        <item itemvalue="C/C++ 文件.daynamic_array_manual.cpp" />
       </list>
     </recent_temporary>
   </component>
-  <component name="SelectedDebugProfileService">{
-  &quot;profileIdByStamp&quot;: [
+  <component name="SelectedDebugProfileService"><![CDATA[{
+  "profileIdByStamp": [
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.linked_list.cpp&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ 文件.queue_manual.cpp"
       },
-      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
+      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
     },
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.dynamic_array.cpp&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ 文件.queue.cpp"
       },
-      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
+      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
     },
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.linked_list_manual.cpp&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ 文件.linked_list_manual.cpp"
       },
-      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
+      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
     },
     {
-      &quot;first&quot;: {
-        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ 文件.daynamic_array_manual.cpp&quot;
+      "first": {
+        "##RUN_CONFIGURATION##": "C/C++ 文件.stack.cpp"
       },
-      &quot;second&quot;: &quot;e7a10930-345e-47b5-a435-3f6d89b4b4d6&quot;
+      "second": "e7a10930-345e-47b5-a435-3f6d89b4b4d6"
     }
   ],
-  &quot;modificationCount&quot;: 6
-}</component>
+  "modificationCount": 10
+}]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="默认任务">
       <changelist id="597924e5-0f5d-4a8c-aa25-fecc02da05fd" name="更改" comment="" />
@@ -182,6 +186,7 @@
     <MESSAGE value="linked-list0.5" />
     <MESSAGE value="Merge remote-tracking branch 'origin/main'&#10;&#10;# Conflicts:&#10;#&#9;.idea/workspace.xml" />
     <MESSAGE value="linked-list1.0" />
-    <option name="LAST_COMMIT_MESSAGE" value="linked-list1.0" />
+    <MESSAGE value="stack &amp; queue0.5" />
+    <option name="LAST_COMMIT_MESSAGE" value="stack &amp; queue0.5" />
   </component>
 </project>
